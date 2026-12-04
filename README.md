@@ -21,3 +21,4 @@ Mi nombre es Alejandro, soy un joven que actualmente esta estudiando para ser de
 ### Proyectos Bonitos 📚
 
 Encriptador basico: https://alensgamer.github.io/Encriptador/
+Pokedex: https://alensgamer.github.io/MiPokedexConApi/
